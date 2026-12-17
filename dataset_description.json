@@ -1,0 +1,28 @@
+{
+  "Name": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Monachino, Alexa D.",
+    "Lopez, Kelsie L.",
+    "Underwood, Ellen",
+    "Tao, Alice",
+    "Nelson, Charles",
+    "Berde, Charles",
+    "Cornelissen, Laura",
+    "Hensch, Takao",
+    "Gabard-Durnam, Laurel"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.5931539",
+      "DOI": "10.5281/zenodo.5931539",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
