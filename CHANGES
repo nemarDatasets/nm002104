@@ -1,2 +1,5 @@
+1.0.1 2026-12-19
+  - Documented HAPPE 2.0 GABA 14-recording raw subset and applicable ethics/sharing documentation in README.
+
 1.0.0 2026-12-17
   - Initial BIDS conversion from https://doi.org/10.5281/zenodo.5931539.
