@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
+  "description": "Visual-evoked potential (VEP) EEG recordings from infants in the General Anesthesia and Brain Activity (GABA) Study and the Infant Sibling Project (ISP). The dataset comprises 14 raw EEG recordings, about 0.12 hours in total, drawn from the HAPPE 2.0 GABA subset and converted to BIDS. The files are event-related and intended for studying visual-evoked responses in infant EEG.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Monachino, Alexa D.": {},
     "Lopez, Kelsie L.": {},
@@ -12,6 +16,26 @@
     "Hensch, Takao": {},
     "Gabard-Durnam, Laurel": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "general anesthesia"
+    },
+    {
+      "term": "HAPPE"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.5931539",
@@ -29,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "16.15 MB (30 files)"
   ],
@@ -47,28 +68,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains visual-evoked potential (VEP) event-related EEG files from the General Anesthesia and Brain Activity (GABA) Study and the Infant Sibling Project (ISP). It has been converted to BIDS and comprises 14 recordings totaling roughly 0.12 hours of data. The data derive from a publicly released Zenodo deposit.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "general anesthesia"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "d54f5e8d69a50055bad0fb80e9cb77244e3ed5c12cca9729d30c1fed4540a269"
+  "source_hash": "e2d7fd75c530843879fe1a8a0b4e8dc37cadf73a8279420ea9037972282369c6"
 }
