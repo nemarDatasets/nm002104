@@ -1,7 +1,7 @@
 {
   "Name": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -23,6 +23,6 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "Approved by the Institutional Review Boards of Boston Children's Hospital and Boston University (IRB #X06-08-0374); written informed consent was obtained from caregivers prior to participation (Source: https://doi.org/10.5281/zenodo.5931539)."
   ]
 }
