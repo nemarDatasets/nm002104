@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
-  "description": "Visual-evoked potential (VEP) EEG recordings from infants in the General Anesthesia and Brain Activity (GABA) Study and the Infant Sibling Project (ISP). The dataset comprises 14 raw EEG recordings, about 0.12 hours in total, drawn from the HAPPE 2.0 GABA subset and converted to BIDS. The files are event-related and intended for studying visual-evoked responses in infant EEG.",
+  "description": "This dataset provides 14 raw continuous infant EEG recordings (about 30 s each) from the General Anesthesia and Brain Activity (GABA) study, converted to BIDS and BrainVision format. The recordings were acquired at 250 Hz with 40 scalp EEG channels during a visual-evoked potential (VEP) task, with stimulus events marked at 0.5 s intervals. It is a raw subset of a Zenodo record that also includes data from the Infant Sibling Project.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     },
     {
-      "term": "infant"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
       "term": "general anesthesia"
     },
     {
-      "term": "HAPPE"
+      "term": "Infant Sibling Project"
     }
   ],
   "related_identifiers": [
@@ -71,5 +73,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e2d7fd75c530843879fe1a8a0b4e8dc37cadf73a8279420ea9037972282369c6"
+  "methods_description": "Continuous scalp EEG was recorded at 250 Hz from 40 channels using a Brain Products system. Visual stimulus onsets were marked at 0.5 s intervals. Electrode coordinates are provided in the CapTrak space.",
+  "source_hash": "1ee01276bc687918b616873880613d8e8191e5d3fd6033d29c5e36533ff9c40a"
 }
