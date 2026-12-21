@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
-  "description": "This BIDS derivative dataset provides 14 derived/simulated 30-s infant EEG recordings (29.996 s each) from the Infant Sibling Project (ISP) simulated VEP subset of Zenodo 5931539 (sim-good_*.set / sim-artifact_*.set), reduced to 39 spatially-distributed channels plus CZ (40 channels total) at 250 Hz with a simulated VEP waveform added and converted to BrainVision format.",
+  "description": "A BIDS derivative dataset of 14 simulated visual-evoked potential (VEP) EEG recordings of about 30 seconds each, derived from Infant Sibling Project baseline EEG. The segments were reduced to 40 channels (39 spatially distributed channels plus CZ) at 250 Hz, and a simulated VEP waveform was added. The files are a subset of the upstream Zenodo record from the General Anesthesia and Brain Activity (GABA) study and the Infant Sibling Project, converted to BrainVision format. They are intended for testing event-related potential processing pipelines such as HAPPE+ER.",
+  "methods_description": "Thirty-second infant baseline EEG segments from the Infant Sibling Project were reduced to 39 spatially distributed channels plus CZ at 250 Hz. A simulated VEP waveform extracted from channel Oz was added to each channel, with artifact independent components added in the artifact variants. Stimulus events were marked at 0.5 s intervals, and the data were converted to BrainVision BIDS format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,15 +28,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "event-related potentials"
     },
     {
-      "term": "general anesthesia"
+      "term": "infant"
     },
     {
-      "term": "Infant Sibling Project"
+      "term": "simulated data"
+    },
+    {
+      "term": "HAPPE+ER"
     }
   ],
   "related_identifiers": [
@@ -73,6 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Derived from 30-s ISP baseline EEG segments reduced to 39 spatially-distributed channels plus CZ (40 channels total) at 250 Hz with a simulated VEP waveform added (sim-good_*.set / sim-artifact_*.set) and converted to BrainVision format. Visual stimulus onsets were marked at 0.5 s intervals. Electrode coordinates are provided in the CapTrak space.",
-  "source_hash": "1ee01276bc687918b616873880613d8e8191e5d3fd6033d29c5e36533ff9c40a"
+  "source_hash": "9196212815e4d986822245c27c7a3b5a1d8208db821116e2d23299df72a5c59c"
 }
