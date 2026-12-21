@@ -1,10 +1,14 @@
+1.0.3	2026-12-21
+  - Correct subset provenance in dataset_description.json, .nemar/metadata.json, README.md, and CHANGES: the 14x250Hz 40-channel BrainVision recordings derive from the Infant Sibling Project (ISP) simulated VEP subset (sim-good_*.set / sim-artifact_*.set) of Zenodo 5931539, not the 5x1000Hz 128-channel raw GABA (.raw) files; set DatasetType to "derivative" with GeneratedBy and removed "raw GABA" wording.
+  - Quote the exact matching ISP subset ethics sentence verbatim from Zenodo 5931539 in dataset_description.json (EthicsApprovals) and README.md.
+
 1.0.2	2026-12-20
   - Replace exempt ethics placeholder with Boston Children's Hospital and Boston University IRB #X06-08-0374 and caregiver written consent from Zenodo 5931539 in dataset_description.json and README.md.
   - Expand README.md (renamed from README) with participant scope, VEP paradigm and event codes (trial_type=VEP, value=1), 40-channel 250 Hz recording details, and full BIDS file layout including derivatives/neuralreport/.
   - Write official NEMAR CC-BY-4.0 LICENSE file and normalize CHANGES headers.
 
 1.0.1	2026-12-19
-  - Added subset scope note identifying the 14 raw EEG recordings from the HAPPE 2.0 GABA subset.
+  - Added subset scope note (earlier misattributed to the GABA subset; corrected in 1.0.3 to the ISP simulated VEP subset).
 
 1.0.0	2026-12-17
   - Initial BIDS conversion from https://doi.org/10.5281/zenodo.5931539.

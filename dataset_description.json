@@ -1,8 +1,14 @@
 {
   "Name": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.2",
-  "DatasetType": "raw",
+  "Version": "1.0.3",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "HAPPE+ER / NEMAR BIDS conversion",
+      "Description": "14 30-s Infant Sibling Project (ISP) baseline EEG segments reduced to 39 spatially-distributed channels (+ CZ) at 250 Hz with a simulated VEP waveform added (subset of sim-good_*.set / sim-artifact_*.set from Zenodo 5931539), converted to BrainVision BIDS format."
+    }
+  ],
   "License": "CC-BY-4.0",
   "Authors": [
     "Monachino, Alexa D.",
@@ -23,6 +29,6 @@
     }
   ],
   "EthicsApprovals": [
-    "Approved by the Institutional Review Boards of Boston Children's Hospital and Boston University (IRB #X06-08-0374); written informed consent was obtained from caregivers prior to participation (Source: https://doi.org/10.5281/zenodo.5931539)."
+    "The Infant Sibling Project was carried out in accordance with the recommendations of the Institutional Review Board at Boston University and Boston Children's Hospital (#X06-08-0374), with written informed consent from all caregivers prior to their child's participation in the study. (Source: https://doi.org/10.5281/zenodo.5931539)"
   ]
 }
