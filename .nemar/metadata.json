@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
-  "description": "A BIDS derivative dataset of 14 simulated visual-evoked potential (VEP) EEG recordings of about 30 seconds each, derived from Infant Sibling Project baseline EEG. The segments were reduced to 40 channels (39 spatially distributed channels plus CZ) at 250 Hz, and a simulated VEP waveform was added. The files are a subset of the upstream Zenodo record from the General Anesthesia and Brain Activity (GABA) study and the Infant Sibling Project, converted to BrainVision format. They are intended for testing event-related potential processing pipelines such as HAPPE+ER.",
-  "methods_description": "Thirty-second infant baseline EEG segments from the Infant Sibling Project were reduced to 39 spatially distributed channels plus CZ at 250 Hz. A simulated VEP waveform extracted from channel Oz was added to each channel, with artifact independent components added in the artifact variants. Stimulus events were marked at 0.5 s intervals, and the data were converted to BrainVision BIDS format.",
+  "description": "A BIDS derivative dataset of 14 simulated visual-evoked potential (VEP) EEG recordings, each about 30 seconds long, derived from infant baseline EEG in the Infant Sibling Project. Each recording was reduced to 40 channels (39 spatially distributed channels plus CZ) at 250 Hz. A simulated VEP waveform was added, with stimulus events every 0.5 s. The data are a subset of the Zenodo record from the General Anesthesia and Brain Activity (GABA) study and ISP, converted to BrainVision format, and are intended for testing event-related potential processing pipelines such as HAPPE+ER.",
+  "methods_description": "Thirty-second ISP baseline EEG segments were reduced to 39 spatially distributed channels plus CZ and downsampled to 250 Hz. A simulated VEP waveform extracted from channel Oz was added to each channel. Artifact independent components were added in the artifact variants. The files were converted to BrainVision format with stimulus events at 0.5 s intervals.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,17 +24,16 @@
     {
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     },
     {
-      "term": "event-related potentials"
+      "term": "simulated data"
     },
     {
       "term": "infant"
     },
     {
-      "term": "simulated data"
+      "term": "event-related potentials"
     },
     {
       "term": "HAPPE+ER"
@@ -75,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9196212815e4d986822245c27c7a3b5a1d8208db821116e2d23299df72a5c59c"
+  "source_hash": "1b096063e78cde30025d9d2d36bf5b890b18ce91c5465f1de946f32176721186"
 }
