@@ -1,7 +1,7 @@
 {
   "Name": "Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
