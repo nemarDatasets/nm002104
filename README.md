@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002104-blue)](https://doi.org/10.82901/nemar.nm002104)
+
 # Visual-Evoked Potential (VEP) Event-Related Files from the General Anesthesia and Brain Activity (GABA) Study and Infant Sibling Project (ISP)
 
 This BIDS derivative dataset (`DatasetType: derivative`) contains **14 derived/simulated continuous EEG recordings** (`sub-01` through `sub-14`, 1 recording per subject, **0.1167 hours** total; `29.996 s` / ~30 s per recording) converted to BrainVision format (`.vhdr`, `.vmrk`, `.eeg`) from a 14-file subset of the **Infant Sibling Project (ISP) simulated VEP** files in Zenodo record `10.5281/zenodo.5931539` (version `1`, `CC-BY-4.0`).
